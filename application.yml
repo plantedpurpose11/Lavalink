@@ -14,16 +14,13 @@ lavalink:
       soundcloud: true
       twitch: true
       vimeo: true
-      nico: true
       http: true
       local: false
     bufferDurationMs: 400
     frameBufferDurationMs: 5000
-    youtubePlaylistLoadLimit: 6
     playerUpdateInterval: 5
     youtubeSearchEnabled: true
     soundcloudSearchEnabled: true
-    gc-warnings: true
 
 plugins:
   youtube:
@@ -35,15 +32,6 @@ plugins:
       - MUSIC
       - WEB
       - ANDROID_VR
-
-metrics:
-  prometheus:
-    enabled: false
-    endpoint: /metrics
-
-sentry:
-  dsn: ""
-  environment: ""
 
 logging:
   file:
