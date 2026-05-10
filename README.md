@@ -1,6 +1,14 @@
-# kotx/koe
+# Lavalink v3
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?code=GmvBUT&referralCode=kot!)
+Lavalink v3.7.12 with the [youtube-source](https://github.com/lavalink-devs/youtube-source) plugin for YouTube playback support.
 
 ## Setup
-Just change the `PORT` and `PASSWORD` env vars or edit them in `application.yml`. Then deploy to your favorite provider. 
+
+1. Deploy to Railway (or any Docker host)
+2. The password is set in `application.yml` (default: `lavap2wbot`)
+3. Server listens on port `8080`
+
+## Configuration
+
+- **YouTube**: Uses the `youtube-source` plugin (built-in YouTube source is deprecated and broken)
+- **Other sources**: Bandcamp, SoundCloud, Twitch, Vimeo enabled by default
