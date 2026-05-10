@@ -32,7 +32,10 @@ plugins:
       - MUSIC
       - ANDROID_VR
       - WEB
-      - WEBEMBEDDED
+      - MWEB
+      - TVHTML5_SIMPLY
+    oauth:
+      enabled: true
 
 logging:
   file:
@@ -41,6 +44,7 @@ logging:
   level:
     root: INFO
     lavalink: INFO
+    dev.lavalink.youtube.http.YoutubeOauth2Handler: INFO
 
   logback:
     rollingpolicy:
