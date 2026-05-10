@@ -36,6 +36,8 @@ plugins:
       - TVHTML5_SIMPLY
     oauth:
       enabled: true
+      refreshToken: ${YOUTUBE_OAUTH_REFRESH_TOKEN}
+      skipInitialization: true
 
 logging:
   file:
